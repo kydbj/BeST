@@ -1,0 +1,10 @@
+{
+  "dataset": "fcvid",
+  "data_path": "/mnt/add_disk/fcvid/fcvid_clip_1024_vl_24layer.h5",
+  "weight": "/mnt/add_disk/fcvid/weight_consider_cls.h5",
+  "num_class": 239,
+  "train_list": "/home/sunzhe/svh/data/fcvid/train_github_2.txt",
+  "val_list": "/home/sunzhe/svh/data/fcvid/val_github_2.txt",
+  "test_list": "/home/sunzhe/svh/data/fcvid/test_github_2.txt",
+  "retrieval_list": "/home/sunzhe/svh/data/fcvid/train_github_2.txt"
+}
